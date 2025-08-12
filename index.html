@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball Puzzle Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🎯 Ball Puzzle</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-label">Level:</span>
+                    <span id="current-level">1</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Moves:</span>
+                    <span id="move-count">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Best:</span>
+                    <span id="best-moves">-</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-board-container">
+            <div id="game-board" class="game-board"></div>
+        </div>
+
+        <div class="game-controls">
+            <button id="reset-btn" class="btn btn-secondary">Reset Level</button>
+            <button id="undo-btn" class="btn btn-secondary">Undo</button>
+            <button id="prev-level-btn" class="btn btn-secondary">← Previous</button>
+            <button id="next-level-btn" class="btn btn-primary">Next →</button>
+        </div>
+
+        <div class="level-selector">
+            <h3>Level Selector</h3>
+            <div id="level-grid" class="level-grid"></div>
+        </div>
+
+        <div id="victory-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>🎉 Level Complete!</h2>
+                <p>Moves: <span id="victory-moves">0</span></p>
+                <p>Best: <span id="victory-best">-</span></p>
+                <div class="modal-buttons">
+                    <button id="replay-btn" class="btn btn-secondary">Replay</button>
+                    <button id="next-level-modal-btn" class="btn btn-primary">Next Level</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html> 
